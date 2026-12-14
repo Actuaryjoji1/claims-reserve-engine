@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claims-reserve-engine"
+version = "0.1.0"
+description = "Reproducible DuckDB-backed actuarial claims reserving, loss-triangle analytics, and severity risk modelling engine."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "George Mutie", email = "georgemutie754@gmail.com"}
+]
+keywords = ["actuarial", "insurance", "reserving", "chain-ladder", "duckdb", "risk-modelling"]
+dependencies = [
+    "duckdb>=1.0.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+reserve-engine = "claims_reserve_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

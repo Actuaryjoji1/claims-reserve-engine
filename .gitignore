@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data / DuckDB files
+*.duckdb
+*.duckdb.wal
+outputs/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
